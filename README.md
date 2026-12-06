@@ -1,2 +1,2 @@
-# speed-of-sound(safe and soud! tutututututututuuuuuuuuu)
+# speed-of-sound(safe and sound! tutututututututuuuuuuuuu)
 Laboratory work
